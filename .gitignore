@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.zsc
+*.zip
+*.obj
+*.ztl
+*.zvr
+**/KHStageData/python/
+**/KHStageData/io/
+**/KHStageData/group_*
+**/stage_runtime/request.*
+**/stage_runtime/response.*
+**/stage_runtime/launcher_*.txt

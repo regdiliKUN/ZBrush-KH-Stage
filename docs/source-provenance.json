@@ -1,0 +1,33 @@
+{
+  "version": "0.3",
+  "release_archive": "KHStage_0.3_Windows_x64.zip",
+  "archive_bytes": 26588714,
+  "archive_sha256": "983c9dca3f5a0221e53c091051c2bc55059d8c4535099db25f3c115f1a92af81",
+  "public_source_change": "StageWorker.cs: remove developer-machine Python fallback; use bundled relative Python only. The accepted ZIP is unchanged.",
+  "files": [
+    {
+      "path": "src/ZStartup/ZPlugs64/KHStage.txt",
+      "accepted_package_sha256": "d801b761f06bf02a273eac880962ea23fb824df1fc25f93082c03804fe2b4398",
+      "public_source_sha256": "d801b761f06bf02a273eac880962ea23fb824df1fc25f93082c03804fe2b4398",
+      "identical": true
+    },
+    {
+      "path": "src/ZStartup/ZPlugs64/KHStageData/stage_engine.py",
+      "accepted_package_sha256": "03d91be06cbf745fae49bc5681da8336b5f3643c0d0063d001bd3ddb0568ca73",
+      "public_source_sha256": "03d91be06cbf745fae49bc5681da8336b5f3643c0d0063d001bd3ddb0568ca73",
+      "identical": true
+    },
+    {
+      "path": "src/ZStartup/ZPlugs64/KHStageData/stage_runtime/StageWorker.cs",
+      "accepted_package_sha256": "48969e5d41caa63bc2166d6a3128cb4bd4e4023c98edc1a6556d8fbae1064344",
+      "public_source_sha256": "2608ce6790579ca540a9e76dd973bb9eb7295a721c091a08e8fcdf7f17d082eb",
+      "identical": false
+    },
+    {
+      "path": "src/ZStartup/ZPlugs64/KHStageData/stage_runtime/build_stage_worker.ps1",
+      "accepted_package_sha256": "30d10b240eda5151a56e662187b5f4cf85b267bc36b7b524505e9841accc43a5",
+      "public_source_sha256": "30d10b240eda5151a56e662187b5f4cf85b267bc36b7b524505e9841accc43a5",
+      "identical": true
+    }
+  ]
+}
