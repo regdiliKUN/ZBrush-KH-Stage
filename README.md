@@ -74,4 +74,4 @@ Prepare 与 Import 之间不要换 Tool、切换成员或编辑网格。整个�
 
 ## 开源许可
 
-自有代码使用 [MIT License](LICENSE)，该授权也覆盖 v0.3 安装 ZIP 中的自有代码。Python、NumPy 及其依赖保留原许可证，见 [第三方许可证索引](docs/第三方许可证.md)。ZBrush 宿主程序不在包内。
+自有代码使用 [GNU AGPL-3.0 License](LICENSE)，该授权也覆盖 v0.3 安装 ZIP 中的自有代码。Python、NumPy 及其依赖保留原许可证，见 [第三方许可证索引](docs/第三方许可证.md)。ZBrush 宿主程序不在包内。
