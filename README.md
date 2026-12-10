@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # KH Stage 0.3 · ZBrush 两阶段切换插件
 
 为同一个 Tool 的源 SubTool 和配件建立 **Home / Target 两个空间位置**，整组切换后继续雕刻。两阶段共享同一份当前雕刻内容。
